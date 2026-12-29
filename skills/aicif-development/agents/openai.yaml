@@ -1,0 +1,4 @@
+interface:
+  display_name: "Разбор изменений AICIF"
+  short_description: "Независимая критика предложений по развитию AICIF"
+  default_prompt: "Используй $aicif-development для критической проверки предлагаемого изменения метамодели AICIF."
